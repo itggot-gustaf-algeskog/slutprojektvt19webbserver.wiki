@@ -17,3 +17,13 @@ Det var ett litet problem att komma ihåg hur man gjorde er- och sekvensdiagram 
 
 ## Vad ska du göra nästa gång?
 Bli helt klar med projektplanen då jag har ganska lite kvar av den och vet att jag faktiskt kan blir klar nästa gång och då som jag skrev senast kunna börja med projektet.
+
+# 2019-04-11
+## Vad har du gjort?
+Jag har fortsatt med projektplanen och nu gjort klart den eftersom jag gjorde klart ER-diagrammet och beskrivningen av mappstruktur och filer.
+
+## Vilka problem stötte du på?
+Jag hade lite problem med online verktyget jag använde när jag gjorde ER-diagrammet men lyckades förstå hur jag skulle göra det snyggare i slutändan
+
+## Vad ska du göra nästa gång?
+Jag ska påbörja mitt projekt d.v.s. skapa min databas, slim filer, app.rb och min funktionsfil och göra mina skisser och planering till verklighet.
