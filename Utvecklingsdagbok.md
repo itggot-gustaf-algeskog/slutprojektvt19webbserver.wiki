@@ -28,3 +28,12 @@ Jag hade lite problem med online verktyget jag använde när jag gjorde ER-diagr
 ## Vad ska du göra nästa gång?
 Jag ska påbörja mitt projekt d.v.s. skapa min databas, slim filer, app.rb och min funktionsfil och göra mina skisser och planering till verklighet.
 
+# 2019-04-25
+## Vad har du gjort?
+Jag har skapat filer såsom app.rb och functions.rb där jag har gjort den första funktionen som läser in produkt information. Jag har även skapat layout och index sidan och lagt till saker som searchbar, kundvagn och länk till inloggning.
+
+## Vilka problem stötte du på?
+Jag hade lite problem att få app.rb och functions.rb att samarbeta eftersom jag glömde använda mig av sessions först så jag spenderade lite tid på det.
+
+## Vad ska du göra nästa gång?
+Jag ska börja på de olika delsidorna såsom kundvagnen, produktsidor och inloggningssida och skapa funktioner till dessa sidor.
