@@ -27,3 +27,4 @@ Jag hade lite problem med online verktyget jag använde när jag gjorde ER-diagr
 
 ## Vad ska du göra nästa gång?
 Jag ska påbörja mitt projekt d.v.s. skapa min databas, slim filer, app.rb och min funktionsfil och göra mina skisser och planering till verklighet.
+
