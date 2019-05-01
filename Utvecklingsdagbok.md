@@ -37,3 +37,13 @@ Jag hade lite problem att få app.rb och functions.rb att samarbeta eftersom jag
 
 ## Vad ska du göra nästa gång?
 Jag ska börja på de olika delsidorna såsom kundvagnen, produktsidor och inloggningssida och skapa funktioner till dessa sidor.
+
+# 2019-05-01
+## Vad har du gjort?
+Först fixade jag headern på sidan d.v.s. jag la till css så att alla elementen lades på rätt plats och anpassades. Sedan skapade jag en login sida och la till css på den och gjorde sedan samma sak med registreringssidan. Sedan skapade jag routes för dessa sidor och gjorde funktionerna så att information kunde sparas i databasen. Sen skapade jag länkning till produktsidor så att när man klickar på en viss produkt tas man till den specifika produktsidan och la till så att lite information visas på de specifika produktsidorna. Sedan la jag till unika kundvagnar så att om man är inloggad så länkas man till sin egna kundvagn.
+
+## Vilka problem stötte du på?
+När jag skapade sidorna som genereras såsom produktsidorna så funkade inte css:en eller bilderna vilket jag fixade genom att ge mer specifika routes genom att lägga till ../ innan det jag länkade till innan och då funkade både css:en och bilderna efter det.
+
+## Vad ska du göra nästa gång?
+Jag ska lägga till så att man kan likea och dislikea produkter om man är inloggad samt göra en kommentars funktion på produktsidorna. Jag ska även fixa så att man kan lägga till produkter i kundvagnen och göra en profilsida där man kan se information om vilket stadie leveransen är i.
