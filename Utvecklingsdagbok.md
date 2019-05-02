@@ -47,3 +47,13 @@ När jag skapade sidorna som genereras såsom produktsidorna så funkade inte cs
 
 ## Vad ska du göra nästa gång?
 Jag ska lägga till så att man kan likea och dislikea produkter om man är inloggad samt göra en kommentars funktion på produktsidorna. Jag ska även fixa så att man kan lägga till produkter i kundvagnen och göra en profilsida där man kan se information om vilket stadie leveransen är i.
+
+# 2019-05-02
+## Vad har du gjort?
+Jag la till en sökfunktion så man kan söka på produkter och få upp dem. Sen designade jag produktsidan och startsidan så att de blev tydligare att se vad som tillhör var och så att det inte ser stökigt ut. Sedan la jag till ett ratingsystem på produktsidorna så att man kan tumma upp eller ner produkten så den totala ratingen förändras. Sist la jag till en profilsida och en utloggningsknapp på denna sida.
+
+## Vilka problem stötte du på?
+Jag märkte att om man gick in på en specifik produktsida kunde man fortfarande se information från andra produkter så jag la till så att bara informationen från rätt produkt visades. Först hade också problem med sökningsfunktionen att den bara funkade om man skrev helt rätt med stora bokstäver men jag fixade så att man kunde skriva med små bokstäver.
+
+## Vad ska du göra nästa gång?
+Jag ska göra klart kommentarsfunktionen på produktsidan och skapa funktionen för att lägga till produkter i kundvagnen.
