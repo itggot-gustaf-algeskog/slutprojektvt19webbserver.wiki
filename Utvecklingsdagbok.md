@@ -57,3 +57,10 @@ Jag märkte att om man gick in på en specifik produktsida kunde man fortfarande
 
 ## Vad ska du göra nästa gång?
 Jag ska göra klart kommentarsfunktionen på produktsidan och skapa funktionen för att lägga till produkter i kundvagnen.
+
+# 2019-05-03
+## Vad har du gjort?
+Först så skapade jag kommentarsfunktion på produktsidorna och gjorde så att bara den som skrivit kommentaren kan redigera den. Jag skapade även error meddelanden på alla funktionerna såsom t.ex. att man måste vara inloggad för att kommentera produkter och om man inte är det så kommer ett meddelande upp som skickar dig till inloggningssidan. Sist gjorde jag hela kundvagnssystemet d.v.s. jag gjorde så man kan lägga till produkter i kundvagnen och sen att man kan "köpa" dem och även att man kan ta bort enstaka produkter från kundvagnen.
+
+## Vilka problem stötte du på?
+Jag hade glömt fixa med error variablerna så att de resetades efter man fått errorn vilket gjorde att även om man inte gjorde något fel andra gången så fick man ändå errormeddelandet.
