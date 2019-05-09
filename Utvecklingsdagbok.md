@@ -64,3 +64,13 @@ Först så skapade jag kommentarsfunktion på produktsidorna och gjorde så att 
 
 ## Vilka problem stötte du på?
 Jag hade glömt fixa med error variablerna så att de resetades efter man fått errorn vilket gjorde att även om man inte gjorde något fel andra gången så fick man ändå errormeddelandet.
+
+# 2019-05-09
+## Vad har du gjort?
+Jag har gjort så att funktionerna i functions ligger i en module. Sedan gjorde jag även dokumentation för alla gets och post i app.rb och skapade dokumentationssidan.
+
+## Vilka problem stötte du på?
+Det var lite svårt att tänka på vad man skulle skriva i dokumentationen.
+
+## Vad ska du göra nästa gång?
+Jag ska fortsätta med dokumentationen och dokumentera mina funktioner i functions.rb och börja ändra på saker som jag får feedback på.
