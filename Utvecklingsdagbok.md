@@ -74,3 +74,10 @@ Det var lite svårt att tänka på vad man skulle skriva i dokumentationen.
 
 ## Vad ska du göra nästa gång?
 Jag ska fortsätta med dokumentationen och dokumentera mina funktioner i functions.rb och börja ändra på saker som jag får feedback på.
+
+# 2019-05-23
+## Vad har du gjort?
+Jag flyttade så att det nu inte ligger några sessions eller redirects i modeln och gjorde om funktionerna så att de funkar med ändringarna. sedan dokumenterade jag allt i både app.rb och functions.rb.
+
+## Vilka problem stötte du på?
+Det var lite klurigt ibland att skriva om funktionerna så de fungerade på samma sätt som innan såsom att tänka på var jag behövde lägga in variabler för att byta ut sessions.
